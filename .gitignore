@@ -1,1 +1,4 @@
 *.DS_Store
+
+# WHAMM screenshots held back until names/phones are checked or blurred
+Projects/WHAMM/_hold-review/
